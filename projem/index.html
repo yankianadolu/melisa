@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>YANKI | Siber Zorbalıkla Mücadele</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="chatbot.css">
+</head>
+<body>
+
+<canvas id="bg" style="position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;pointer-events:none;"></canvas>
+
+
+
+<div class="navbar">
+  <div class="logo">
+    <img src="yanki-logo2.png" alt="YANKI Logo">
+    <span>YANKI</span>
+  </div>
+  <div class="nav-links">
+    <button onclick="showPage('home')">Ana Sayfa</button>
+    <button onclick="showPage('projects')">Projelerimiz</button>
+    <button onclick="showPage('events')">Etkinliklerimiz</button>
+  </div>
+</div>
+
+<div id="home" class="page active">
+  <h1>YANKI:Siber Zorbalıkla Mücadele</h1>
+  <p>Daha güvenli bir dijital dünya için buradayız.</p>
+  <div class="card-grid home-cards">
+    <div class="card" onclick="this.classList.toggle('open')">
+      <div class="card-title">📘 Bilgilendirme</div>
+      <div class="card-content">Siber zorbalık, dijital teknolojiler kullanılarak birine kasıtlı, tekrarlayan bir şekilde zarar verme eylemidir. Sosyal medya, mesajlaşma platformları veya oyunlarda aşağılama, alay etme, dışlama, tehdit veya özel bilgilerin izinsiz paylaşılması gibi şekillerde ortaya çıkabilir.</div>
+    </div>
+    <div class="card" onclick="this.classList.toggle('open')">
+      <div class="card-title">🤝 Destek</div>
+      <div class="card-content">Zorbalığa maruz kalıyorsanız asla sessiz kalmayın. Ailenize, öğretmeninize veya güvendiğiniz bir yetişkine durumu anlatın. Gerekli durumlarda kanıtları ekran görüntüsü alarak saklayın, ardından kişiyi engelleyin. Ayrıca "ihbarweb.org.tr" adresi üzerinden, 112'yi arayarak veya kolluk kuvvetlerine başvurarak resmi destek talebinde bulunabilirsiniz.</div>
+    </div>
+  </div>
+</div>
+
+<div id="projects" class="page">
+  <h1 class="red-title">PROJELERİMİZ</h1>
+  <div class="card-grid">
+    <div class="card">Okul Seminerleri</div>
+    <div class="card">Yapay Zeka Destekli "YANKI'YA SOR"</div>
+    <div class="card" onclick="window.open('https://www.instagram.com/yanki.2026', '_blank')" style="cursor: pointer;">
+      Instagram Hesabımız (@yanki.2026)
+    </div>
+  </div>
+</div>
+  
+<div id="events" class="page">
+  <h1>Etkinliklerimiz</h1>
+  <div class="card-grid">
+    <div class="card">21 Nisan – Doç. Dr. Bircan ERGÜN ile Seminer</div>
+    <div class="card">30 Nisan – Haybeden Project</div>
+    <div class="card">7 Mayıs – Av. Murat Osman KANDIR</div>
+  </div>
+</div>
+
+<div id="survey" class="survey-overlay">
+  <div class="survey-box">
+    <h2>🧠 Sınır Algısı Mini Testi</h2>
+    <p id="surveyQuestion"></p>
+    <div class="btn-group">
+      <button class="btn-joke" onclick="answerSurvey('Şaka')">Şaka</button>
+      <button class="btn-bully" onclick="answerSurvey('Zorbalık')">Zorbalık</button>
+      <button class="btn-unsure" onclick="answerSurvey('Emin değilim')">Emin değilim</button>
+    </div>
+  </div>
+</div>
+
+
+
+<script src="script.js"></script>
+<script src="chatbot.js"></script>
+</body>
+</html>
